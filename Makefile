@@ -4,7 +4,7 @@ all: sv2v
 
 sv2v:
 	mkdir -p bin
-	stack install --install-ghc --local-bin-path bin
+	stack install --install-ghc --local-bin-path bin --allow-different-user
 
 clean:
 	stack clean
